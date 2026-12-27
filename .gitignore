@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+data/raw/
+data/private/
+outputs/
+*.csv
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
